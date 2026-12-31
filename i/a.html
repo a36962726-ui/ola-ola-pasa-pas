@@ -53,9 +53,9 @@ function actualizar(dt) {
   if (y <= 0) { y = 0; vy = 0; saltos = 0; }
   falta -= vel * dt;
   if (falta <= 0) {
-    const h = 35 + Math.random() * Math.min(60, 20 + puntos * 3);
+    const h = 55 + Math.random() * Math.min(80, 30 + puntos * 3);
     olas.push({ x: W, w: 70 + h * 0.6, h, paso: false });
-    falta = vel * (0.95 + Math.random() * 0.8);
+    falta = vel * (1.25 + Math.random() * 0.7);
   }
   for (const o of olas) {
     o.x -= vel * dt;
